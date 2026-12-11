@@ -16,6 +16,7 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 | # | Title | Difficulty | Solution | Topics |
 |---|-------|-----------|----------|---------|
 | 2 | Add Two Numbers | 🟡 Medium | [Java](solutions/0002-add-two-numbers/Solution.java) | Linked List, Math, Recursion |
+| 6 | Zigzag Conversion | 🟡 Medium | [Java](solutions/0006-zigzag-conversion/Solution.java) | String, Simulation |
 | 9 | Palindrome Number | 🟢 Easy | [Java](solutions/0009-palindrome-number/Solution.java) | Math |
 | 14 | Longest Common Prefix | 🟢 Easy | [Java](solutions/0014-longest-common-prefix/Solution.java) | String |
 | 20 | Valid Parentheses | 🟢 Easy | [Java](solutions/0020-valid-parentheses/Solution.java) | String, Stack |
@@ -61,10 +62,10 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 ## 📊 Progress Stats
 
 ```
-Total Problems: 42
-├─ Easy:   23 problems (54.8%)
-├─ Medium: 18 problems (42.9%)
-└─ Hard:   1 problem (2.4%)
+Total Problems: 43
+├─ Easy:   23 problems (53.5%)
+├─ Medium: 19 problems (44.2%)
+└─ Hard:   1 problem (2.3%)
 
 Topics Covered:
 ✓ Math & Number Theory

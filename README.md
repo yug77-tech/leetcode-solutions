@@ -25,6 +25,7 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 | 35 | Search Insert Position | 🟢 Easy | [Java](solutions/0035-search-insert-position/Solution.java) | Binary Search |
 | 39 | Combination Sum | 🟡 Medium | [Java](solutions/0039-combination-sum/Solution.java) | Array, Backtracking |
 | 46 | Permutations | 🟡 Medium | [Java](solutions/0046-permutations/Solution.java) | Array, Backtracking |
+| 48 | Rotate Image | 🟡 Medium | [Java](solutions/0048-rotate-image/Solution.java) | Array, Matrix, Math |
 | 58 | Length of Last Word | 🟢 Easy | [Java](solutions/0058-length-of-last-word/Solution.java) | String, Two Pointers |
 | 66 | Plus One | 🟢 Easy | [Java](solutions/0066-plus-one/Solution.java) | Array, Math |
 | 70 | Climbing Stairs | 🟢 Easy | [Java](solutions/0070-climbing-stairs/Solution.java) | Dynamic Programming |
@@ -62,9 +63,9 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 ## 📊 Progress Stats
 
 ```
-Total Problems: 43
-├─ Easy:   23 problems (53.5%)
-├─ Medium: 19 problems (44.2%)
+Total Problems: 44
+├─ Easy:   23 problems (52.3%)
+├─ Medium: 20 problems (45.5%)
 └─ Hard:   1 problem (2.3%)
 
 Topics Covered:

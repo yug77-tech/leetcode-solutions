@@ -58,15 +58,16 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 | 1381 | Design a Stack with Increment Operation | 🟡 Medium | [Java](solutions/1381-design-stack-with-increment-operation/CustomStack.java) | Stack, Design |
 | 1441 | Build an Array with Stack Operations | 🟡 Medium | [Java](solutions/1441-build-array-with-stack-operations/Solution.java) | Stack, Simulation |
 | 2747 | Count Zero Request Servers | 🟡 Medium | [Java](solutions/2747-count-zero-request-servers/Solution.java) | Array, Hash Table, Sliding Window, Sorting |
+| 3110 | Score of a String | 🟢 Easy | [Java](solutions/3110-score-of-a-string/Solution.java) | String, ASCII |
 | 3736 | Minimum Moves to Equal Array Elements III | 🟢 Easy | [Java](solutions/3736-minimum-moves-to-equal-array-elements-iii/Solution.java) | Array, Math, Greedy |
 
 ## 📊 Progress Stats
 
 ```
-Total Problems: 44
-├─ Easy:   23 problems (52.3%)
-├─ Medium: 20 problems (45.5%)
-└─ Hard:   1 problem (2.3%)
+Total Problems: 45
+├─ Easy:   24 problems (53.3%)
+├─ Medium: 20 problems (44.4%)
+└─ Hard:   1 problem (2.2%)
 
 Topics Covered:
 ✓ Math & Number Theory

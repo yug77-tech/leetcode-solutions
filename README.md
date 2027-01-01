@@ -43,6 +43,7 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 | 225 | Implement Stack using Queues | 🟢 Easy | [Java](solutions/0225-implement-stack-using-queues/MyStack.java) | Stack, Queue, Design |
 | 232 | Implement Queue using Stacks | 🟢 Easy | [Java](solutions/0232-implement-queue-using-stacks/MyQueue.java) | Stack, Queue, Design |
 | 258 | Add Digits | 🟢 Easy | [Java](solutions/0258-add-digits/Solution.java) | Math, Number Theory |
+| 278 | First Bad Version | 🟢 Easy | [Java](solutions/0278-first-bad-version/Solution.java) | Binary Search, Interactive |
 | 448 | Find All Numbers Disappeared in an Array | 🟢 Easy | [Java](solutions/0448-find-all-numbers-disappeared-in-an-array/Solution.java) | Array, Hash Table |
 | 442 | Find All Duplicates in an Array | 🟡 Medium | [Java](solutions/0442-find-all-duplicates-in-an-array/Solution.java) | Array, Hash Table |
 | 453 | Minimum Moves to Equal Array Elements | 🟡 Medium | [Java](solutions/0453-minimum-moves-to-equal-array-elements/Solution.java) | Array, Math |
@@ -64,9 +65,9 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 ## 📊 Progress Stats
 
 ```
-Total Problems: 45
-├─ Easy:   24 problems (53.3%)
-├─ Medium: 20 problems (44.4%)
+Total Problems: 46
+├─ Easy:   25 problems (54.3%)
+├─ Medium: 20 problems (43.5%)
 └─ Hard:   1 problem (2.2%)
 
 Topics Covered:

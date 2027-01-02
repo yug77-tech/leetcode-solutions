@@ -40,6 +40,7 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 | 123 | Best Time to Buy and Sell Stock III | 🔴 Hard | [Java](solutions/0123-best-time-buy-sell-stock-iii/Solution.java) | Array, DP, State Machine |
 | 169 | Majority Element | 🟢 Easy | [Java](solutions/0169-majority-element/Solution.java) | Array, Boyer-Moore Algorithm |
 | 190 | Reverse Bits | 🟢 Easy | [Java](solutions/0190-reverse-bits/Solution.java) | Bit Manipulation |
+| 217 | Contains Duplicate | 🟢 Easy | [Java](solutions/0217-contains-duplicate/Solution.java) | Array, Hash Table |
 | 225 | Implement Stack using Queues | 🟢 Easy | [Java](solutions/0225-implement-stack-using-queues/MyStack.java) | Stack, Queue, Design |
 | 232 | Implement Queue using Stacks | 🟢 Easy | [Java](solutions/0232-implement-queue-using-stacks/MyQueue.java) | Stack, Queue, Design |
 | 258 | Add Digits | 🟢 Easy | [Java](solutions/0258-add-digits/Solution.java) | Math, Number Theory |
@@ -66,9 +67,9 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 ## 📊 Progress Stats
 
 ```
-Total Problems: 47
-├─ Easy:   26 problems (55.3%)
-├─ Medium: 20 problems (42.6%)
+Total Problems: 48
+├─ Easy:   27 problems (56.3%)
+├─ Medium: 20 problems (41.7%)
 └─ Hard:   1 problem (2.1%)
 
 Topics Covered:

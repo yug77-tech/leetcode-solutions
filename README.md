@@ -58,6 +58,7 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 | 1267 | Count Servers that Communicate | 🟡 Medium | [Java](solutions/1267-count-servers-that-communicate/Solution.java) | Array, Counting |
 | 1381 | Design a Stack with Increment Operation | 🟡 Medium | [Java](solutions/1381-design-stack-with-increment-operation/CustomStack.java) | Stack, Design |
 | 1441 | Build an Array with Stack Operations | 🟡 Medium | [Java](solutions/1441-build-array-with-stack-operations/Solution.java) | Stack, Simulation |
+| 1929 | Concatenation of Array | 🟢 Easy | [Java](solutions/1929-concatenation-of-array/Solution.java) | Array, Simulation |
 | 2747 | Count Zero Request Servers | 🟡 Medium | [Java](solutions/2747-count-zero-request-servers/Solution.java) | Array, Hash Table, Sliding Window, Sorting |
 | 3110 | Score of a String | 🟢 Easy | [Java](solutions/3110-score-of-a-string/Solution.java) | String, ASCII |
 | 3736 | Minimum Moves to Equal Array Elements III | 🟢 Easy | [Java](solutions/3736-minimum-moves-to-equal-array-elements-iii/Solution.java) | Array, Math, Greedy |
@@ -65,10 +66,10 @@ All solutions live in the `solutions/` directory, organized by problem number. E
 ## 📊 Progress Stats
 
 ```
-Total Problems: 46
-├─ Easy:   25 problems (54.3%)
-├─ Medium: 20 problems (43.5%)
-└─ Hard:   1 problem (2.2%)
+Total Problems: 47
+├─ Easy:   26 problems (55.3%)
+├─ Medium: 20 problems (42.6%)
+└─ Hard:   1 problem (2.1%)
 
 Topics Covered:
 ✓ Math & Number Theory
